@@ -48,7 +48,7 @@ jobs:
 
       - name: Upload Backup Artifact (30 Days Retention)
         if: steps.check_secret.outputs.skip != 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dokanos-atlas-m0-backup
           path: ./backups/*.gz
